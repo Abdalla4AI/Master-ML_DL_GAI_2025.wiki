@@ -1,4 +1,3 @@
-
 # Chapter1: Exercises & Note 1:
 
 In this chapter we have covered some of the most important concepts in Machine  Learning. In the next chapters we will dive deeper and write more code, but before we  do, make sure you know how to answer the following questions:
